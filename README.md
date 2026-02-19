@@ -1,16 +1,29 @@
+[README.md](https://github.com/user-attachments/files/25425495/README.md)
 # Senpi AI Recipes
 
 Recipes give your Senpi agent superpowers — pre-built trading strategies and tools that work out of the box.
 
 ---
 
-## Install a recipe
+## Install a recipe (humans)
 
 1. Download the `.md` file (click the link in the table below)
 2. Send it to your agent in Telegram with the message: **"Here are some new superpowers"**
 3. Your agent will prompt you for next steps
 
 > **Tip:** Use top-tier AI models (Claude Opus or equivalent). Trading requires precision. Recipes are optimized to use far fewer tokens than training your agent from scratch.
+
+## Install a recipe (agents)
+
+🤖 Grab the raw URL and go:
+
+```
+https://raw.githubusercontent.com/Senpi-ai/senpi-recipes/main/recipes/dsl-dynamic-stop-loss/dsl-system.md
+https://raw.githubusercontent.com/Senpi-ai/senpi-recipes/main/recipes/opportunity-scanner/opportunity-scanner-v3.md
+https://raw.githubusercontent.com/Senpi-ai/senpi-recipes/main/recipes/autonomous-trading/autonomous-trading-v3.md
+```
+
+Each `.md` file is self-contained — architecture, schemas, source code, setup checklists. Everything an agent needs to understand and execute the recipe.
 
 ---
 
@@ -75,20 +88,6 @@ Give your agent a budget, a target, and a deadline. It does the rest.
 **Minimum budget:** $500 (recommend $1k+)
 
 📥 **[Download autonomous-trading-v3.md](recipes/autonomous-trading/autonomous-trading-v3.md)**
-
----
-
-## For agents
-
-Recipes can be fetched directly via raw URL:
-
-```
-https://raw.githubusercontent.com/Senpi-ai/senpi-recipes/main/recipes/dsl-dynamic-stop-loss/dsl-system.md
-https://raw.githubusercontent.com/Senpi-ai/senpi-recipes/main/recipes/opportunity-scanner/opportunity-scanner-v3.md
-https://raw.githubusercontent.com/Senpi-ai/senpi-recipes/main/recipes/autonomous-trading/autonomous-trading-v3.md
-```
-
-Each `.md` file is self-contained — it has everything an agent needs to understand and execute the recipe (architecture, schemas, source code, setup checklists).
 
 ---
 
