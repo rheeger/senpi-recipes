@@ -1,3 +1,4 @@
+[autonomous-trading-v3 (1).md](https://github.com/user-attachments/files/25425699/autonomous-trading-v3.1.md)
 # Recipe: Autonomous Trading Strategy
 
 Give your agent a budget, a target, and a deadline — then let it trade.
@@ -6,12 +7,15 @@ The agent creates a strategy wallet, sets up risk rules, scans for opportunities
 
 ## Prerequisites
 
-Before using this recipe, set up these two recipes from [go.senpi.ai/recipes](http://go.senpi.ai/recipes):
+Before using this recipe, install these two companion recipes:
 
 1. **Dynamic Stop Loss (DSL)** — protects open positions with trailing stops, tier-based profit locking, and automatic exits
-2. **Opportunity Scanner** — scores all Hyperliquid perps across 4 pillars (smart money, market structure, technicals, funding) to find high-conviction trades
+   - Download: https://raw.githubusercontent.com/Senpi-ai/senpi-recipes/main/recipes/dsl-dynamic-stop-loss/dsl-system.md
 
-This recipe orchestrates both into a fully autonomous trading loop.
+2. **Opportunity Scanner** — scores all Hyperliquid perps across 4 pillars (smart money, market structure, technicals, funding) to find high-conviction trades
+   - Download: https://raw.githubusercontent.com/Senpi-ai/senpi-recipes/main/recipes/opportunity-scanner/opportunity-scanner-v3.md
+
+This recipe orchestrates both into a fully autonomous trading loop. If the agent does not already have DSL and Opportunity Scanner installed, fetch and install them first before proceeding.
 
 ---
 
